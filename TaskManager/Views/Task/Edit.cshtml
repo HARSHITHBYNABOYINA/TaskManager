@@ -1,0 +1,26 @@
+﻿@model TaskManager.ViewModels.TaskEditVM
+@{
+    ViewData["Title"] = "Edit Task";
+}
+
+<div class="card-auth">
+    <h3 class="mb-4 text-center">Edit Task</h3>
+
+    <form asp-controller="Task" asp-action="Edit" method="post">
+        <input type="hidden" asp-for="Id" />
+        <div asp-validation-summary="ModelOnly" class="text-danger mb-2"></div>
+
+        <div class="mb-3">
+            <label asp-for="TaskName" class="form-label"></label>
+            <input asp-for="TaskName" class="form-control" />
+            <span asp-validation-for="TaskName" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Update</button>
+        <a asp-controller="Task" asp-action="Index" class="btn btn-link w-100">Cancel</a>
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

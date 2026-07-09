@@ -1,0 +1,82 @@
+﻿@model List<TaskManager.Models.TaskItem>
+@{
+    ViewData["Title"] = "My Tasks";
+}
+
+<h2 class="mb-1">Welcome, @ViewBag.UserName 👋</h2>
+<p class="text-muted mb-4">Here's what's on your list today.</p>
+
+<div class="row mb-4 g-3">
+    <div class="col-md-4">
+        <div class="stat-card stat-total">
+            <h3>@Model.Count</h3>
+            <div>Total Tasks</div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="stat-card stat-pending">
+            <h3>@ViewBag.PendingCount</h3>
+            <div>Pending</div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="stat-card stat-completed">
+            <h3>@ViewBag.CompletedCount</h3>
+            <div>Completed</div>
+        </div>
+    </div>
+</div>
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h5 class="m-0">Your Tasks</h5>
+    <a asp-controller="Task" asp-action="Create" class="btn btn-primary">+ Add New Task</a>
+</div>
+
+<div class="table-responsive">
+    <table class="table table-bordered task-table bg-white align-middle">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Task Name</th>
+                <th>Created Date</th>
+                <th>Completed Date</th>
+                <th class="text-center">Done</th>
+                <th class="text-center">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (!Model.Any())
+            {
+                <tr>
+                    <td colspan="6" class="text-center text-muted py-4">No tasks yet. Add your first task!</td>
+                </tr>
+            }
+            @foreach (var task in Model)
+            {
+                <tr class="@(task.IsCompleted ? "task-done" : "")">
+                    <td>@task.Id</td>
+                    <td>@task.TaskName</td>
+                    <td>@task.CreatedDate.ToString("dd-MMM-yyyy hh:mm tt")</td>
+                    <td>@(task.CompletedDate?.ToString("dd-MMM-yyyy hh:mm tt") ?? "—")</td>
+                    <td class="text-center">
+                        <form asp-controller="Task" asp-action="ToggleComplete" method="post" class="m-0">
+                            @Html.AntiForgeryToken()
+
+                            <input type="hidden" name="id" value="@task.Id" />
+                            <input type="hidden" name="isCompleted" value="@(!task.IsCompleted)" />
+
+                            <input type="checkbox"
+                                   class="form-check-input"
+                            @(task.IsCompleted ? "checked" : null)
+                                   onchange="this.form.submit()" />
+                        </form>
+                    </td>
+                    <td class="text-center">
+                        <a asp-controller="Task" asp-action="Edit" asp-route-id="@task.Id" class="btn btn-sm btn-outline-secondary">Edit</a>
+                        <a asp-controller="Task" asp-action="Delete" asp-route-id="@task.Id" class="btn btn-sm btn-outline-danger">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

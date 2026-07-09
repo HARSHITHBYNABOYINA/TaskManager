@@ -1,0 +1,326 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\views\\task\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:views\\task\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\views\\task\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:views\\task\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\views\\task\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:views\\task\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\migrations\\20260703102416_intial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:migrations\\20260703102416_intial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\views\\task\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:views\\task\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\viewmodels\\accountvms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:viewmodels\\accountvms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\viewmodels\\taskvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:viewmodels\\taskvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|c:\\users\\rasoo\\onedrive\\desktop\\harshith.net\\taskmanager\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D88A686-D64C-497E-BADF-11B4299743EC}|TaskManager.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Views\\Task\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Task\\Index.cshtml",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Views\\Task\\Index.cshtml",
+              "RelativeToolTip": "Views\\Task\\Index.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAwEcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-03T10:12:56.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-03T09:50:47.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T10:14:04.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Services\\EmailService.cs",
+              "RelativeToolTip": "Services\\EmailService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwDEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T09:55:46.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T09:53:02.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Views\\Task\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Task\\Create.cshtml",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Views\\Task\\Create.cshtml",
+              "RelativeToolTip": "Views\\Task\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-03T10:10:39.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TaskController.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "Controllers\\TaskController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAiwI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T10:15:24.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Views\\Task\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Task\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Views\\Task\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Task\\Edit.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-03T10:12:17.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260703102416_intial.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Migrations\\20260703102416_intial.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260703102416_intial.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Migrations\\20260703102416_intial.cs",
+              "RelativeToolTip": "Migrations\\20260703102416_intial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T10:24:17.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Views\\Task\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Task\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Views\\Task\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Task\\Delete.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-03T10:11:16.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-03T10:08:39.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-03T10:03:45.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TaskVM.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\ViewModels\\TaskVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\TaskVM.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\ViewModels\\TaskVM.cs",
+              "RelativeToolTip": "ViewModels\\TaskVM.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T10:02:19.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccountVMs.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\ViewModels\\AccountVMs.cs",
+              "RelativeDocumentMoniker": "ViewModels\\AccountVMs.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\ViewModels\\AccountVMs.cs",
+              "RelativeToolTip": "ViewModels\\AccountVMs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T10:01:17.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "Services\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Services\\IEmailService.cs",
+              "RelativeToolTip": "Services\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T09:54:49.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T09:49:16.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "Models\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Models\\TaskItem.cs",
+              "RelativeToolTip": "Models\\TaskItem.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T09:47:54.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\rasoo\\OneDrive\\Desktop\\harshith.net\\TaskManager\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T09:46:40.415Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
